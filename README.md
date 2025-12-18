@@ -22,6 +22,16 @@ add at the moment. To stop the program just kill it in any way you want.
 Seperate virtual controllers are created for each one plugged into the adapter
 and hotplugging (both controllers and adapters) is supported.
 
+Loading Script at Boot
+----------------------
+If you want the script to run at boot run the helper script
+```
+sudo ./install-linux.sh
+```
+
+This script sets up uinput and the script to load at boot, udev rules, and user permissions
+
+
 Quirks
 ------
 * It's new, so there might be bugs! Please report them!
